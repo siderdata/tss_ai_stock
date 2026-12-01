@@ -1,14 +1,5 @@
 {
-  "today_buys": {
-    "159949.SZ": {
-      "date": "2026-11-30",
-      "qty": 34900
-    },
-    "159967.SZ": {
-      "date": "2026-11-30",
-      "qty": 142000
-    }
-  },
+  "today_buys": {},
   "circuit_breaker": {
     "active": false
   }

@@ -1,22 +1,22 @@
 {
-  "date": "2026-11-30",
-  "actual_position": 7.0,
+  "date": "2026-12-01",
+  "actual_position": 6.0,
   "anchor": 7.0,
-  "base": 5.0,
+  "base": 7.0,
   "deltas": {
-    "margin": 0,
+    "margin": -1,
     "kline": 0,
-    "macd": 1
+    "macd": 0
   },
   "band": [
-    1.0,
-    7.0
+    3.0,
+    9.0
   ],
   "constraint_note": "阶段4 ≤ 8",
-  "prev_margin_adjust": 2,
+  "prev_margin_adjust": 1,
   "prev_kline_adjust": 0,
   "baseline_margin_adjust": 2,
   "baseline_kline_adjust": 0,
   "prev_macd_tier": 3,
-  "baseline_macd_tier": 2
+  "baseline_macd_tier": 3
 }
