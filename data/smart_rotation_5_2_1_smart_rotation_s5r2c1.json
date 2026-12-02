@@ -2,7 +2,7 @@
   "protocol": "strategy_action_v1",
   "strategy": "smart_rotation_s5r2c1",
   "trade_date": "2026-12-02",
-  "timestamp": "2026-12-02T13:00:37",
+  "timestamp": "2026-12-02T14:00:41",
   "phase": {
     "main_phase": "逐浪 (S5-R2-C1)",
     "sub_phase": "日内战术"
@@ -11,21 +11,21 @@
     {
       "target": "159949.SZ",
       "action": "HOLD",
-      "target_pct": 2.305547748008537,
+      "target_pct": 2.315509714758734,
       "action_pct": 0.0,
       "reason": "战术持有: 2.3% (无 LLM, 维持)"
     },
     {
       "target": "159967.SZ",
       "action": "HOLD",
-      "target_pct": 3.8500509733758745,
+      "target_pct": 3.8568663007297297,
       "action_pct": 0.0,
       "reason": "战术持有: 3.9% (无 LLM, 维持)"
     }
   ],
   "reason": "SRC 25.0%, buffer [0%, 45%]; 当前 6.2%, 无 LLM → 维持",
   "position_intent": {
-    "recommended_ratio": 6.16,
+    "recommended_ratio": 6.17,
     "reason": "SRC 25.0%, buffer [0%, 45%]; 当前 6.2%, 无 LLM → 维持"
   },
   "_source": "smart_rotation",
@@ -39,11 +39,11 @@
     "macd_threshold": 10
   },
   "base_ratio": 25.0,
-  "adjusted_ratio": 6.16,
+  "adjusted_ratio": 6.17,
   "llm_decision_loaded": false,
   "phase_mode": "tactical",
   "current_position": {
-    "159949.SZ": 2.305547748008537,
-    "159967.SZ": 3.8500509733758745
+    "159949.SZ": 2.315509714758734,
+    "159967.SZ": 3.8568663007297297
   }
 }
