@@ -1,30 +1,32 @@
 {
   "trade_date": "2026-12-02",
-  "timestamp": "2026-12-02 13:55",
+  "timestamp": "2026-12-02 14:25",
   "phase": {
-    "current_phase": "V32共振-主升上涨浪",
-    "main_phase": "主升上涨浪",
+    "current_phase": "V32共振-低位震荡期",
+    "main_phase": "低位震荡期",
     "sub_phase": "V32信号驱动",
-    "confidence": 95
+    "confidence": 94
   },
   "position": {
     "recommended_ratio": 50.0,
     "position_desc": "5成",
-    "position_min": 40.0,
-    "position_max": 60.0,
-    "reason": "V32共振: 🟢止跌上涨 10个指数",
+    "position_min": 50.0,
+    "position_max": 90.0,
+    "reason": "V32共振: 🟢止跌上涨 6个指数 [V32限权: phase=70% → 范围 50-90%, 原始建议 30% 已上调]",
     "actual_ratio": 50.0,
-    "raw_v32_ratio": 50.0,
-    "phase_recommended_ratio": null
+    "raw_v32_ratio": 30.0,
+    "phase_recommended_ratio": 70.0
   },
   "v32_detail": {
     "latest_signal": "🟢止跌上涨",
-    "latest_time": "13:55",
+    "latest_time": "14:25",
     "latest_type": "BUY",
-    "indices_count": 10,
-    "total_events_today": 5,
-    "buy_signals": 4,
+    "indices_count": 6,
+    "total_events_today": 6,
+    "buy_signals": 5,
     "sell_signals": 1
   },
-  "_source": "v32_resonance_adapter"
+  "_source": "v32_resonance_adapter",
+  "_stale": true,
+  "_stale_minutes": 30.0
 }
