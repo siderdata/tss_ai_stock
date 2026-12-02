@@ -1,28 +1,28 @@
 {
   "market_sentiment": "volatile",
   "resonance_type": "divergence",
-  "confidence": 0.75,
-  "description": "Rule8跳水档触发成立(159967距日高-2.29%~-2.68%区间反复)但SELL被品种级T+1整单剔除(今日09:50买入28400股锁死全天,t1_dropped full_drop),今日无执行通道;159949距日高-1.68%未触发;明日09:30解锁后09:51档重发SELL锁利",
+  "confidence": 0.78,
+  "description": "午休前档:双持仓Rule8持续成立(159949 -2.39pct/159967 -2.87pct 距日高),主力-128.2亿+广度48.2pct转弱+港股走弱,锁利意图维持;T+1锁定今日不可执行,明日09:51解锁后重发;2e快讯本档未重采(11:07档无风险项)",
   "v72_breadth_check": {
     "v72_phase": "低位震荡期",
-    "v72_score": 8.26,
+    "v72_score": 7.73,
     "breadth_score": "中性",
     "consistency": "partial",
     "rule10_applied": true,
     "rule10_outcome": "观望"
   },
   "adjustments": {
-    "159967.SZ": {
-      "action": "HOLD",
-      "pct": 0,
-      "reason": "Rule8触发成立但T+1锁死(当日买入28400股,full_drop),今日不可卖;反抽0.511未修复回0.5125上方;明日09:51档必须重发SELL(预计~22400股,占持仓30%)"
-    },
     "159949.SZ": {
-      "action": "HOLD",
+      "action": "SELL",
       "pct": 0,
-      "reason": "距日高-1.68%未达-2%触发位1.1074,回撤深度-3.15%未达5%,继续布防1.1074"
+      "reason": "Rule8持续成立(距日高-2.39%,破布防线1.1074),浮盈+1.34%,Σ20pp上限让位159967,T+1锁定,明日09:51一并重发"
+    },
+    "159967.SZ": {
+      "action": "SELL",
+      "pct": 20,
+      "reason": "Rule8跳水档持续成立:距日高-2.87%,主力-128.2亿加速流出+广度48.2%转弱+缩量,浮盈+1.94%锁利;T+1将full_drop,明日09:51重发"
     }
   },
-  "timestamp": "2026-12-02 10:47:56",
-  "expires_at": "2026-12-02 10:55:56"
+  "timestamp": "2026-12-02 11:22:46",
+  "expires_at": "2026-12-02 11:30:46"
 }
