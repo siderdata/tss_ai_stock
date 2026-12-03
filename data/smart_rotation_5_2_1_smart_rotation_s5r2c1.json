@@ -2,7 +2,7 @@
   "protocol": "strategy_action_v1",
   "strategy": "smart_rotation_s5r2c1",
   "trade_date": "2026-12-03",
-  "timestamp": "2026-12-03T13:03:14",
+  "timestamp": "2026-12-03T14:00:41",
   "phase": {
     "main_phase": "逐浪 (S5-R2-C1)",
     "sub_phase": "日内战术"
@@ -11,29 +11,29 @@
     {
       "target": "159949.SZ",
       "action": "HOLD",
-      "target_pct": 0.6179566061890316,
+      "target_pct": 0.6105189260517735,
       "action_pct": 0.0,
       "reason": "战术持有: 0.6% (无 LLM, 维持)"
     },
     {
       "target": "159967.SZ",
       "action": "HOLD",
-      "target_pct": 6.113881163889802,
+      "target_pct": 4.217072145888953,
       "action_pct": 0.0,
-      "reason": "战术持有: 6.1% (无 LLM, 维持)"
+      "reason": "战术持有: 4.2% (无 LLM, 维持)"
     },
     {
       "target": "588030.SH",
       "action": "HOLD",
-      "target_pct": 11.42507197081863,
+      "target_pct": 7.866675746607004,
       "action_pct": 0.0,
-      "reason": "战术持有: 11.4% (无 LLM, 维持)"
+      "reason": "战术持有: 7.9% (无 LLM, 维持)"
     }
   ],
-  "reason": "SRC 25.0%, buffer [0%, 45%]; 当前 18.2%, 无 LLM → 维持",
+  "reason": "SRC 25.0%, buffer [0%, 45%]; 当前 12.7%, 无 LLM → 维持",
   "position_intent": {
-    "recommended_ratio": 18.16,
-    "reason": "SRC 25.0%, buffer [0%, 45%]; 当前 18.2%, 无 LLM → 维持"
+    "recommended_ratio": 12.69,
+    "reason": "SRC 25.0%, buffer [0%, 45%]; 当前 12.7%, 无 LLM → 维持"
   },
   "_source": "smart_rotation",
   "pool": "POOL_9",
@@ -46,12 +46,12 @@
     "macd_threshold": 10
   },
   "base_ratio": 25.0,
-  "adjusted_ratio": 18.16,
+  "adjusted_ratio": 12.69,
   "llm_decision_loaded": false,
   "phase_mode": "tactical",
   "current_position": {
-    "159949.SZ": 0.6179566061890316,
-    "159967.SZ": 6.113881163889802,
-    "588030.SH": 11.42507197081863
+    "159949.SZ": 0.6105189260517735,
+    "159967.SZ": 4.217072145888953,
+    "588030.SH": 7.866675746607004
   }
 }
