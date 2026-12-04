@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "actual_position": 4.5,
-  "anchor": 5.0,
+  "anchor": 4.5,
   "base": 2.5,
   "deltas": {
     "margin": 0,
