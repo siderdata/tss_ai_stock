@@ -1,12 +1,12 @@
 {
   "date": "2026-12-07",
-  "actual_position": 4.5,
+  "actual_position": 5.5,
   "anchor": 4.5,
   "base": 7.0,
   "deltas": {
     "margin": 0,
     "kline": 0,
-    "macd": 0
+    "macd": 1
   },
   "band": [
     3.0,
@@ -17,6 +17,6 @@
   "prev_kline_adjust": 0,
   "baseline_margin_adjust": 0,
   "baseline_kline_adjust": 0,
-  "prev_macd_tier": 3,
+  "prev_macd_tier": 4,
   "baseline_macd_tier": 3
 }
