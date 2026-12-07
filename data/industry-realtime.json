@@ -1,277 +1,277 @@
 {
   "success": true,
-  "timestamp": "2026-12-07 10:52:45",
+  "timestamp": "2026-12-07 11:07:11",
   "industry_signals": [
     {
       "name": "深红利",
       "symbol": "SZ399324",
-      "close": 7376.562,
-      "rise": 0.92,
-      "rise_change_3d": "0.250",
+      "close": 7380.506,
+      "rise": 0.97,
+      "rise_change_3d": "0.310",
       "composite_score": 51.75
     },
     {
       "name": "上红利",
       "symbol": "SH000015",
-      "close": 3290.655,
-      "rise": 0.69,
-      "rise_change_3d": "0.250",
-      "composite_score": 53.75
+      "close": 3284.4,
+      "rise": 0.5,
+      "rise_change_3d": "0.080",
+      "composite_score": 46.75
     },
     {
       "name": "中证传媒",
       "symbol": "SZ399971",
-      "close": 1086.696,
-      "rise": 0.41,
-      "rise_change_3d": "-2.500",
+      "close": 1089.979,
+      "rise": 0.71,
+      "rise_change_3d": "-2.200",
       "composite_score": 43.75
     },
     {
       "name": "中证信息",
       "symbol": "SH000935",
-      "close": 6019.925,
-      "rise": -1.4,
-      "rise_change_3d": "-5.230",
-      "composite_score": 47.75
+      "close": 6070.928,
+      "rise": -0.57,
+      "rise_change_3d": "-4.430",
+      "composite_score": 50.75
     },
     {
       "name": "中证军工",
       "symbol": "SZ399967",
-      "close": 9601.688,
-      "rise": -2.12,
-      "rise_change_3d": "-3.490",
-      "composite_score": 45.75
+      "close": 9646.418,
+      "rise": -1.67,
+      "rise_change_3d": "-3.040",
+      "composite_score": 47.75
     },
     {
       "name": "中证医疗",
       "symbol": "SZ399989",
-      "close": 6562.213,
-      "rise": 1.31,
-      "rise_change_3d": "0.630",
-      "composite_score": 48.75
+      "close": 6593.835,
+      "rise": 1.8,
+      "rise_change_3d": "1.120",
+      "composite_score": 55.75
     },
     {
       "name": "中证医药",
       "symbol": "SH000933",
-      "close": 7745.071,
-      "rise": 1.1,
-      "rise_change_3d": "1.330",
-      "composite_score": 60.75
+      "close": 7770.237,
+      "rise": 1.43,
+      "rise_change_3d": "1.660",
+      "composite_score": 66.25
     },
     {
       "name": "中证新能",
       "symbol": "SZ399808",
-      "close": 1759.542,
-      "rise": -0.4,
-      "rise_change_3d": "-4.100",
+      "close": 1763.842,
+      "rise": -0.15,
+      "rise_change_3d": "-3.870",
       "composite_score": 39.25
     },
     {
       "name": "中证消费",
       "symbol": "SH000932",
-      "close": 13663.54,
-      "rise": 2.13,
-      "rise_change_3d": "3.720",
+      "close": 13652.845,
+      "rise": 2.05,
+      "rise_change_3d": "3.650",
       "composite_score": 68.75
     },
     {
       "name": "中证煤炭",
       "symbol": "SZ399998",
-      "close": 2148.056,
-      "rise": 1.45,
-      "rise_change_3d": "-0.970",
-      "composite_score": 44.75
+      "close": 2142.432,
+      "rise": 1.18,
+      "rise_change_3d": "-1.230",
+      "composite_score": 39.75
     },
     {
       "name": "中证能源",
       "symbol": "SH000928",
-      "close": 3278.512,
-      "rise": 1.07,
-      "rise_change_3d": "-1.080",
-      "composite_score": 39.75
+      "close": 3270.58,
+      "rise": 0.83,
+      "rise_change_3d": "-1.310",
+      "composite_score": 37.75
     },
     {
       "name": "中证酒",
       "symbol": "SZ399987",
-      "close": 4225.156,
-      "rise": 2.16,
-      "rise_change_3d": "4.580",
+      "close": 4229.03,
+      "rise": 2.25,
+      "rise_change_3d": "4.670",
       "composite_score": 81.75
     },
     {
       "name": "中证金融",
       "symbol": "SH000934",
-      "close": 5765.186,
-      "rise": -0.25,
-      "rise_change_3d": "-0.410",
+      "close": 5759.365,
+      "rise": -0.35,
+      "rise_change_3d": "-0.510",
       "composite_score": 34.75
     },
     {
       "name": "中证银行",
       "symbol": "SZ399986",
-      "close": 8057.524,
-      "rise": -0.43,
-      "rise_change_3d": "0.420",
-      "composite_score": 43.75
+      "close": 8037.492,
+      "rise": -0.68,
+      "rise_change_3d": "0.170",
+      "composite_score": 36.0
     },
     {
       "name": "国证农牧",
       "symbol": "SZ399435",
-      "close": 3425.666,
-      "rise": 1.54,
-      "rise_change_3d": "1.830",
-      "composite_score": 53.75
+      "close": 3414.899,
+      "rise": 1.22,
+      "rise_change_3d": "1.510",
+      "composite_score": 51.75
     },
     {
       "name": "国证地产",
       "symbol": "SZ399393",
-      "close": 2313.989,
-      "rise": -0.23,
-      "rise_change_3d": "-1.270",
-      "composite_score": 53.75
+      "close": 2321.668,
+      "rise": 0.1,
+      "rise_change_3d": "-0.940",
+      "composite_score": 56.75
     },
     {
       "name": "国证基建",
       "symbol": "SZ399359",
-      "close": 2628.393,
-      "rise": 0.72,
-      "rise_change_3d": "0.690",
+      "close": 2625.493,
+      "rise": 0.61,
+      "rise_change_3d": "0.570",
       "composite_score": 46.75
     },
     {
       "name": "国证钢铁",
       "symbol": "SZ399440",
-      "close": 1017.043,
-      "rise": 0.1,
-      "rise_change_3d": "-2.130",
+      "close": 1017.832,
+      "rise": 0.18,
+      "rise_change_3d": "-2.050",
       "composite_score": 42.25
     },
     {
       "name": "国证红利",
       "symbol": "SZ399321",
-      "close": 7617.86,
-      "rise": 0.28,
-      "rise_change_3d": "0.560",
-      "composite_score": 53.75
+      "close": 7603.348,
+      "rise": 0.09,
+      "rise_change_3d": "0.360",
+      "composite_score": 46.75
     },
     {
       "name": "国证食品",
       "symbol": "SZ399396",
-      "close": 15944.768,
-      "rise": 2.31,
-      "rise_change_3d": "3.760",
+      "close": 15942.871,
+      "rise": 2.3,
+      "rise_change_3d": "3.740",
       "composite_score": 75.0
     },
     {
       "name": "机器人50",
       "symbol": "SZ399283",
-      "close": 3611.066,
-      "rise": -0.92,
-      "rise_change_3d": "-3.630",
+      "close": 3621.718,
+      "rise": -0.63,
+      "rise_change_3d": "-3.340",
       "composite_score": 50.75
     },
     {
       "name": "生物医药",
       "symbol": "SZ399441",
-      "close": 1935.341,
-      "rise": 0.66,
-      "rise_change_3d": "-0.570",
-      "composite_score": 49.25
+      "close": 1945.596,
+      "rise": 1.19,
+      "rise_change_3d": "-0.040",
+      "composite_score": 55.0
     },
     {
       "name": "证券公司",
       "symbol": "SZ399975",
-      "close": 663.825,
-      "rise": -0.39,
-      "rise_change_3d": "-2.000",
+      "close": 665.07,
+      "rise": -0.2,
+      "rise_change_3d": "-1.820",
       "composite_score": 34.75
     },
     {
       "name": "有色金属",
       "symbol": "SH000819",
-      "close": 6498.573,
-      "rise": 0.9,
-      "rise_change_3d": "-2.690",
-      "composite_score": 53.75
+      "close": 6527.243,
+      "rise": 1.34,
+      "rise_change_3d": "-2.260",
+      "composite_score": 55.75
     },
     {
       "name": "中证环保",
       "symbol": "SH000827",
-      "close": 1333.259,
-      "rise": -0.27,
-      "rise_change_3d": "-3.040",
+      "close": 1335.805,
+      "rise": -0.08,
+      "rise_change_3d": "-2.850",
       "composite_score": 36.75
     },
     {
       "name": "CSSW传媒",
       "symbol": "SZ399810",
-      "close": 2280.977,
-      "rise": 0.17,
-      "rise_change_3d": "-4.410",
+      "close": 2285.097,
+      "rise": 0.35,
+      "rise_change_3d": "-4.240",
       "composite_score": 34.75
     },
     {
       "name": "CSSW电子",
       "symbol": "SZ399811",
-      "close": 5364.585,
-      "rise": -1.85,
-      "rise_change_3d": "-6.340",
-      "composite_score": 47.75
+      "close": 5415.909,
+      "rise": -0.91,
+      "rise_change_3d": "-5.450",
+      "composite_score": 50.75
     },
     {
       "name": "CS新能车",
       "symbol": "SZ399976",
-      "close": 2806.823,
-      "rise": -0.27,
-      "rise_change_3d": "-3.950",
+      "close": 2813.703,
+      "rise": -0.02,
+      "rise_change_3d": "-3.710",
       "composite_score": 39.25
     },
     {
       "name": "中证红利",
       "symbol": "ZZ000922",
-      "close": 5483.166,
-      "rise": 0.93,
-      "rise_change_3d": "0.330",
+      "close": 5478.608,
+      "rise": 0.85,
+      "rise_change_3d": "0.250",
       "composite_score": 46.75
     },
     {
       "name": "中证红利低波",
       "symbol": "ZZH30269",
-      "close": 11364.18,
-      "rise": 0.2,
-      "rise_change_3d": "0.580",
-      "composite_score": 46.75
+      "close": 11345.68,
+      "rise": 0.04,
+      "rise_change_3d": "0.420",
+      "composite_score": 42.75
     },
     {
       "name": "红利低波100",
       "symbol": "ZZ930955",
-      "close": 11885.735,
-      "rise": 1.24,
-      "rise_change_3d": "1.650",
+      "close": 11882.589,
+      "rise": 1.22,
+      "rise_change_3d": "1.630",
       "composite_score": 58.75
     },
     {
       "name": "科创芯片",
       "symbol": "SH000685",
-      "close": 3097.778,
-      "rise": -0.61,
-      "rise_change_3d": "-3.940",
+      "close": 3117.13,
+      "rise": 0.01,
+      "rise_change_3d": "-3.380",
       "composite_score": 56.75
     },
     {
       "name": "科创信息",
       "symbol": "SH000682",
-      "close": 2135.408,
-      "rise": -0.61,
-      "rise_change_3d": "-3.610",
+      "close": 2146.209,
+      "rise": -0.11,
+      "rise_change_3d": "-3.120",
       "composite_score": 56.75
     },
     {
       "name": "科创生物",
       "symbol": "SH000683",
-      "close": 866.841,
-      "rise": 0.2,
-      "rise_change_3d": "-0.830",
+      "close": 872.043,
+      "rise": 0.8,
+      "rise_change_3d": "-0.240",
       "composite_score": 56.75
     }
   ]
