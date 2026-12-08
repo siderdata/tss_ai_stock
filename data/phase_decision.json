@@ -2,7 +2,7 @@
   "protocol": "strategy_action_v1",
   "strategy": "v72_balance",
   "trade_date": "2026-12-08",
-  "timestamp": "2026-12-08T14:03:16",
+  "timestamp": "2026-12-08T15:02:54",
   "phase": {
     "main_phase": "低位震荡期",
     "sub_phase": "中期",
@@ -13,11 +13,11 @@
     "reason": "震荡持有3成，等待变盘"
   },
   "scores": {
-    "composite_score": 5.11,
-    "daily_score": 6.2,
+    "composite_score": 5.31,
+    "daily_score": 6.3,
     "avg_score": 3.29,
-    "recent_avg": 5.86,
-    "recent_trend": -2.8,
+    "recent_avg": 5.9,
+    "recent_trend": -2.6,
     "high_ratio": 9.3,
     "low_ratio": 65.1
   },
@@ -26,7 +26,7 @@
     "false_breakout_reason": "无突破9分记录",
     "is_single_peak": false,
     "single_peak_warning": "未检测到单峰形态",
-    "peak_score": 5.11,
+    "peak_score": 5.31,
     "drop_from_peak": 0,
     "is_trap_zone": false,
     "is_transition_danger": false,
