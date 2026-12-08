@@ -1,33 +1,33 @@
 {
   "protocol": "strategy_action_v1",
   "strategy": "v72_balance",
-  "trade_date": "2026-12-07",
-  "timestamp": "2026-12-08T09:00:49",
+  "trade_date": "2026-12-08",
+  "timestamp": "2026-12-08T10:00:39",
   "phase": {
     "main_phase": "低位震荡期",
     "sub_phase": "初期",
-    "confidence": 65.0
+    "confidence": 60.0
   },
   "position_intent": {
-    "recommended_ratio": 70.0,
-    "reason": "跌幅-1.6%≤-1%，加2成→7成"
+    "recommended_ratio": 35.0,
+    "reason": "单峰陷阱第3天，建议再减仓1-2成（回落1.53分）"
   },
   "scores": {
-    "composite_score": 4.02,
-    "daily_score": 5.5,
-    "avg_score": 3.24,
-    "recent_avg": 6.47,
-    "recent_trend": -4.14,
-    "high_ratio": 9.5,
-    "low_ratio": 66.7
+    "composite_score": 3.73,
+    "daily_score": 5.0,
+    "avg_score": 3.25,
+    "recent_avg": 5.58,
+    "recent_trend": -4.18,
+    "high_ratio": 9.3,
+    "low_ratio": 67.4
   },
   "warnings": {
     "is_false_breakout": false,
     "false_breakout_reason": "无突破9分记录",
-    "is_single_peak": false,
-    "single_peak_warning": "",
-    "peak_score": 8.53,
-    "drop_from_peak": 4.51,
+    "is_single_peak": true,
+    "single_peak_warning": "连续下跌确认：2天前峰值5.26分，连续2天回落1.53分至3.73分",
+    "peak_score": 5.26,
+    "drop_from_peak": 1.53,
     "is_trap_zone": false,
     "is_transition_danger": false,
     "transition_warning": ""
