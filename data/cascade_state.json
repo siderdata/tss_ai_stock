@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "actual_position": 5.5,
   "anchor": 5.5,
-  "base": 3.5,
+  "base": 6.5,
   "deltas": {
     "margin": 0,
-    "kline": 2,
+    "kline": 0,
     "macd": 0
   },
   "band": [
-    0,
-    5.5
+    2.5,
+    8.5
   ],
   "constraint_note": "阶段4 ≤ 8",
   "prev_margin_adjust": 0,
-  "prev_kline_adjust": 2,
+  "prev_kline_adjust": 0,
   "baseline_margin_adjust": 0,
   "baseline_kline_adjust": 0,
   "prev_macd_tier": 4,
