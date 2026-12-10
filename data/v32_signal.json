@@ -1,6 +1,6 @@
 {
   "trade_date": "2026-12-10",
-  "timestamp": "2026-12-10 10:00",
+  "timestamp": "2026-12-10 11:10",
   "phase": {
     "current_phase": "V32共振-主升上涨浪",
     "main_phase": "主升上涨浪",
@@ -19,14 +19,12 @@
   },
   "v32_detail": {
     "latest_signal": "🟢止跌上涨",
-    "latest_time": "10:00",
+    "latest_time": "11:10",
     "latest_type": "BUY",
     "indices_count": 11,
-    "total_events_today": 4,
-    "buy_signals": 4,
+    "total_events_today": 5,
+    "buy_signals": 5,
     "sell_signals": 0
   },
-  "_source": "v32_resonance_adapter",
-  "_stale": true,
-  "_stale_minutes": 60.2
+  "_source": "v32_resonance_adapter"
 }
