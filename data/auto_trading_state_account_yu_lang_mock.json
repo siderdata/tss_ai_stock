@@ -1,14 +1,5 @@
 {
-  "today_buys": {
-    "588030.SH": {
-      "date": "2026-12-10",
-      "qty": 24500
-    },
-    "588230.SH": {
-      "date": "2026-12-10",
-      "qty": 115600
-    }
-  },
+  "today_buys": {},
   "circuit_breaker": {
     "active": false
   }

@@ -2,22 +2,22 @@
   "count": 3,
   "data": [
     {
-      "average_rise": "1.1830",
+      "average_rise": "1.1030",
       "characteristics": "[\"综合评分中性，多空平衡\", \"无明显方向性\", \"最近支撑位3455（5.4%，cycle_low）\", \"最近阻力位3762（+3.0%，gap_downward）\"]",
-      "composite_score": "7.10",
-      "daily_score": "6.90",
-      "min120_score": "7.00",
+      "composite_score": "7.08",
+      "daily_score": "6.80",
+      "min120_score": "7.20",
       "min30_score": "7.60",
-      "min60_score": "7.40",
+      "min60_score": "7.20",
       "operation_suggestion": "观望为主，等待方向选择；【3个未补缺口+1个跳空未回补提供参考】",
       "ratio": "1.0450",
       "risk_level": "中等",
       "status_name": "中性震荡阶段",
       "status_type": "neutral",
-      "total_amount": 1526026751744,
-      "total_predicted_amount": 1751568563736,
+      "total_amount": 1667275908608,
+      "total_predicted_amount": 1747734721785,
       "trade_time": "2026-12-10 15:00:00",
-      "up_ratio": "83.16"
+      "up_ratio": "85.30"
     },
     {
       "average_rise": "1.2750",

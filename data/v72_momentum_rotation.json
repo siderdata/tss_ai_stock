@@ -2,7 +2,7 @@
   "protocol": "strategy_action_v1",
   "strategy": "v72_momentum",
   "trade_date": "2026-12-11",
-  "timestamp": "2026-12-11T09:00:37",
+  "timestamp": "2026-12-11T10:03:17",
   "phase": {
     "main_phase": "动量轮动",
     "sub_phase": "Top1"
@@ -12,15 +12,15 @@
       "target": "588000.SH",
       "name": "科创50",
       "action": "BUY",
-      "target_pct": 65.0,
+      "target_pct": 35.0,
       "weight_pct": 100.0,
       "reason": "动量轮动 Top1: 科创50 (市场:多头 ×100%)"
     }
   ],
-  "reason": "V7.2 推荐 65% × 风控 100% = 65%",
+  "reason": "V7.2 推荐 35% × 风控 100% = 35%",
   "position_intent": {
-    "recommended_ratio": 65.0,
-    "reason": "V7.2 推荐 65% × 风控 100% = 65%"
+    "recommended_ratio": 35.0,
+    "reason": "V7.2 推荐 35% × 风控 100% = 35%"
   },
   "top1_index": "SH000688",
   "market_state": "多头",
