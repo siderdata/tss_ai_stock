@@ -2,7 +2,7 @@
   "protocol": "strategy_action_v1",
   "strategy": "v72_balance",
   "trade_date": "2026-12-11",
-  "timestamp": "2026-12-11T10:03:16",
+  "timestamp": "2026-12-11T11:00:42",
   "phase": {
     "main_phase": "低位震荡期",
     "sub_phase": "中期",
@@ -10,14 +10,14 @@
   },
   "position_intent": {
     "recommended_ratio": 35.0,
-    "reason": "单峰陷阱第2天，建议再减仓1-2成（回落3.21分）"
+    "reason": "单峰陷阱第2天，建议再减仓1-2成（回落3.77分）"
   },
   "scores": {
-    "composite_score": 3.87,
-    "daily_score": 4.5,
-    "avg_score": 3.48,
-    "recent_avg": 5.07,
-    "recent_trend": -0.15,
+    "composite_score": 3.31,
+    "daily_score": 4.3,
+    "avg_score": 3.47,
+    "recent_avg": 4.95,
+    "recent_trend": -0.71,
     "high_ratio": 8.9,
     "low_ratio": 62.2
   },
@@ -25,12 +25,12 @@
     "is_false_breakout": false,
     "false_breakout_reason": "无突破9分记录",
     "is_single_peak": true,
-    "single_peak_warning": "单峰回落警告：1天前峰值7.08分，回落3.21分，警惕杀跌",
+    "single_peak_warning": "单峰陷阱警报！1天前峰值7.08分，现已回落3.77分至3.31分",
     "peak_score": 7.08,
-    "drop_from_peak": 3.21,
+    "drop_from_peak": 3.77,
     "is_trap_zone": false,
     "is_transition_danger": true,
-    "transition_warning": "阶段4中期评分跌破4分（3.87），可能重新进入阶段3"
+    "transition_warning": "阶段4中期评分跌破4分（3.31），可能重新进入阶段3"
   },
   "_source": "phase_decision_adapter",
   "_source_path": "data/phase_decision.json"

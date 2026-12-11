@@ -2,19 +2,19 @@
   "protocol": "strategy_action_v1",
   "strategy": "S4-R2-C4",
   "trade_date": "2026-12-11",
-  "timestamp": "2026-12-11T10:03:17",
+  "timestamp": "2026-12-11T11:00:43",
   "phase": {
     "main_phase": "逐浪 (S4-R2-C4)",
     "sub_phase": "动量轮动选品"
   },
   "actions": [
     {
-      "target": "512100.SH",
-      "name": "中证1000",
+      "target": "159531.SZ",
+      "name": "国证2000",
       "action": "BUY",
       "target_pct": 17.5,
       "weight_pct": 50.0,
-      "reason": "逐浪 (S4/R2/C4) 选品: 中证1000"
+      "reason": "逐浪 (S4/R2/C4) 选品: 国证2000"
     },
     {
       "target": "510500.SH",
