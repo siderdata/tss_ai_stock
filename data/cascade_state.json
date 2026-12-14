@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-14",
   "actual_position": 5.5,
   "anchor": 5.5,
   "base": 3.5,
@@ -18,5 +18,5 @@
   "baseline_margin_adjust": 0,
   "baseline_kline_adjust": 0,
   "prev_macd_tier": 3,
-  "baseline_macd_tier": 4
+  "baseline_macd_tier": 3
 }
