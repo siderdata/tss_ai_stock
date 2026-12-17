@@ -1,20 +1,20 @@
 {
-  "timestamp": "2026-12-17 11:22:24",
-  "market_sentiment": "neutral",
-  "resonance_type": "divergence",
-  "confidence": 0.62,
-  "description": "综合四连降7.65→7.33, 60分6.90破7, 上证仍站不回3622; 但广度57-79%健康+外围偏多+持仓当日仍涨, Rule8未触发(159967盘中触-2.06%后回升至-1.85%, 弹回即门控不割); HOLD午休, 午后若159967持续<0.4763则Rule8减仓20%",
+  "timestamp": "2026-12-17 13:51:52",
+  "market_sentiment": "bullish",
+  "resonance_type": "tech_resonance",
+  "confidence": 0.65,
+  "description": "企稳延续: 综合7.30企稳, 60分6.70持平, 广度52.8%仍>50%, 上证3618守3613.4; 上海13:48发布AI融合应用政策利好科创/成长系, 159967+1.27%近日高; 但持仓近高位不追, 读仓链路未修复BUY负EV, 54分钟后Phase2按SRC 25%自动回补; HOLD",
   "adjustments": {
     "SH588230": {
       "action": "HOLD",
       "pct": 0,
-      "reason": "距日高-1.33%未触Rule8(线1.3955), 广度健康不减; 破1.3955午后减"
+      "reason": "距日高-1.33%未触Rule8(线1.3955), AI政策顺风但高位不追"
     },
     "SZ159967": {
       "action": "HOLD",
       "pct": 0,
-      "reason": "现-1.85%未触发, 盘中触线后弹回属门控场景; 午后持续<0.4763再按Rule8 SELL20%"
+      "reason": "0.480距日高-1.23%近高位, 等Phase2回补; 破0.4763再SELL20%"
     }
   },
-  "expires_at": "2026-12-17 11:30:24"
+  "expires_at": "2026-12-17 13:59:52"
 }
