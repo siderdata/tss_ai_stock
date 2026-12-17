@@ -1,20 +1,20 @@
 {
-  "timestamp": "2026-12-17 13:51:52",
-  "market_sentiment": "bullish",
-  "resonance_type": "tech_resonance",
-  "confidence": 0.65,
-  "description": "企稳延续: 综合7.30企稳, 60分6.70持平, 广度52.8%仍>50%, 上证3618守3613.4; 上海13:48发布AI融合应用政策利好科创/成长系, 159967+1.27%近日高; 但持仓近高位不追, 读仓链路未修复BUY负EV, 54分钟后Phase2按SRC 25%自动回补; HOLD",
+  "timestamp": "2026-12-17 14:37:23",
+  "market_sentiment": "neutral",
+  "resonance_type": "divergence",
+  "confidence": 0.6,
+  "description": "尾盘弱势但未破位: 综合6.86, 60分6.10, 广度52.4%仍>50%, 上证3615.5逼近日低3613.4, 算力租赁浙大网新跌停为科技情绪利空; 持仓Rule8四条件全部未触发(振幅1.86%/2.32%, 距日高-1.26%/-1.23%, 14:00后未创新低); HOLD, 本轮为LLM决策最后执行点(14:45:00), 之后Phase2接管",
   "adjustments": {
     "SH588230": {
       "action": "HOLD",
       "pct": 0,
-      "reason": "距日高-1.33%未触Rule8(线1.3955), AI政策顺风但高位不追"
+      "reason": "Rule8未触发, 尾盘不动作, 交由Phase2换仓"
     },
     "SZ159967": {
       "action": "HOLD",
       "pct": 0,
-      "reason": "0.480距日高-1.23%近高位, 等Phase2回补; 破0.4763再SELL20%"
+      "reason": "Rule8未触发, 交由Phase2换仓"
     }
   },
-  "expires_at": "2026-12-17 13:59:52"
+  "expires_at": "2026-12-17 14:45:23"
 }
