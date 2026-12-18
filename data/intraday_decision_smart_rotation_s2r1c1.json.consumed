@@ -1,20 +1,20 @@
 {
-  "timestamp": "2026-12-18 11:22:22",
-  "market_sentiment": "volatile",
-  "resonance_type": "divergence",
-  "confidence": 0.58,
-  "description": "午休前: 综合7.12, 60分6.00, 科创广度46.6%再度破50( flip-flop震荡态), 上证3630(+0.39%)守位; 588230弹回峰值渐弱(1.402→1.400)现-1.96%距日高仅差0.04%触发; Rule8未触发, HOLD过午休; 午后13:06若588230持续<1.3995立即手动SELL20%",
+  "timestamp": "2026-12-18 13:23:04",
+  "market_sentiment": "bearish",
+  "resonance_type": "systemic_decline",
+  "confidence": 0.7,
+  "description": "Rule8减仓持久化指令: 跳水≥-2%触发已确认(588230距日高-3.01%持续加深, 159967 -2.87%), 13:07手动SELL被引擎维持当前锚点在13:10买回(仓位回至24.89%), 改用LLM指令通道(×0.3账户传播): SELL 588230 5.7pp + SELL 159967 11.6pp = 账户目标24.89%→约20.0%, 与Rule8浮盈档SELL20%持仓一致; 上证3614.8跌破3622, 振幅3.2%<5%未升级, 14:00后新低再加档",
   "adjustments": {
     "SH588230": {
-      "action": "HOLD",
-      "pct": 0,
-      "reason": "1.400>线1.3995(差0.04%), 触线弹回第4次; 午后持续破线SELL20%(约12300股)"
+      "action": "SELL",
+      "pct": 5.7,
+      "reason": "Rule8跳水触发, 持仓占比8.7%减20%约1.7pp账户层, 指令×0.3传播需5.7pp"
     },
     "SZ159967": {
-      "action": "HOLD",
-      "pct": 0,
-      "reason": "0.479>线0.4782, 平稳; 同上联动"
+      "action": "SELL",
+      "pct": 11.6,
+      "reason": "Rule8跳水触发, 持仓占比17.7%减20%约3.5pp账户层, 指令×0.3传播需11.6pp"
     }
   },
-  "expires_at": "2026-12-18 11:30:22"
+  "expires_at": "2026-12-18 13:31:04"
 }
