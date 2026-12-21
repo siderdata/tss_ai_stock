@@ -2,20 +2,12 @@
   "protocol": "strategy_action_v1",
   "strategy": "r2_stable",
   "trade_date": "2026-12-21",
-  "timestamp": "2026-12-21T10:00:37",
+  "timestamp": "2026-12-21T11:03:21",
   "phase": {
     "main_phase": "逐浪 (S5-R2-C1)",
     "sub_phase": "动量轮动选品"
   },
   "actions": [
-    {
-      "target": "159967.SZ",
-      "name": "创成长",
-      "action": "BUY",
-      "target_pct": 17.5,
-      "weight_pct": 50.0,
-      "reason": "逐浪 (S5/R2/C1) 选品: 创成长"
-    },
     {
       "target": "588230.SH",
       "name": "科创200",
@@ -23,6 +15,14 @@
       "target_pct": 17.5,
       "weight_pct": 50.0,
       "reason": "逐浪 (S5/R2/C1) 选品: 科创200"
+    },
+    {
+      "target": "159531.SZ",
+      "name": "国证2000",
+      "action": "BUY",
+      "target_pct": 17.5,
+      "weight_pct": 50.0,
+      "reason": "逐浪 (S5/R2/C1) 选品: 国证2000"
     }
   ],
   "reason": "逐浪选品 2 只, V7.2 仓位 4成",
