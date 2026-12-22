@@ -2,22 +2,22 @@
   "protocol": "strategy_action_v1",
   "strategy": "v72_balance",
   "trade_date": "2026-12-22",
-  "timestamp": "2026-12-22T10:03:20",
+  "timestamp": "2026-12-22T11:03:21",
   "phase": {
     "main_phase": "低位震荡期",
-    "sub_phase": "后期",
-    "confidence": 75.0
+    "sub_phase": "中期",
+    "confidence": 70.0
   },
   "position_intent": {
     "recommended_ratio": 35.0,
     "reason": "震荡持有3成，等待变盘"
   },
   "scores": {
-    "composite_score": 6.77,
-    "daily_score": 7.4,
-    "avg_score": 4.45,
-    "recent_avg": 6.32,
-    "recent_trend": 0.11,
+    "composite_score": 5.02,
+    "daily_score": 6.6,
+    "avg_score": 4.41,
+    "recent_avg": 5.97,
+    "recent_trend": -1.64,
     "high_ratio": 9.3,
     "low_ratio": 41.9
   },
@@ -26,8 +26,8 @@
     "false_breakout_reason": "无突破9分记录",
     "is_single_peak": false,
     "single_peak_warning": "",
-    "peak_score": 6.69,
-    "drop_from_peak": -0.08,
+    "peak_score": 6.44,
+    "drop_from_peak": 1.42,
     "is_trap_zone": false,
     "is_transition_danger": false,
     "transition_warning": ""
