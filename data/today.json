@@ -2,22 +2,40 @@
   "count": 3,
   "data": [
     {
-      "average_rise": "-1.0400",
-      "characteristics": "[\"全周期极度弱势，市场恐慌\", \"技术指标全面超卖\", \"可能出现技术性反弹\", \"最近阻力位3653（+2.1%，jump_down）\"]",
-      "composite_score": "0.60",
+      "average_rise": "-1.2480",
+      "characteristics": "[\"全周期极度弱势，市场恐慌\", \"技术指标全面超卖\", \"可能出现技术性反弹\", \"最近阻力位3653（+2.4%，jump_down）\"]",
+      "composite_score": "0.50",
       "daily_score": "0.90",
-      "min120_score": "0.40",
-      "min30_score": "0.60",
+      "min120_score": "0.20",
+      "min30_score": "0.40",
+      "min60_score": "0.20",
+      "operation_suggestion": "空仓观望，可小仓位博弈超跌反弹（严格止损）",
+      "ratio": "0.9150",
+      "risk_level": "极高",
+      "status_name": "极端下跌阶段",
+      "status_type": "extreme_bear",
+      "total_amount": 877581638912,
+      "total_predicted_amount": 1187144096045,
+      "trade_time": "2026-12-25 14:00:00",
+      "up_ratio": "16.66"
+    },
+    {
+      "average_rise": "-1.4050",
+      "characteristics": "[\"全周期极度弱势，市场恐慌\", \"技术指标全面超卖\", \"可能出现技术性反弹\", \"最近阻力位3653（+2.4%，jump_down）\"]",
+      "composite_score": "0.61",
+      "daily_score": "0.90",
+      "min120_score": "0.50",
+      "min30_score": "0.40",
       "min60_score": "0.30",
       "operation_suggestion": "空仓观望，可小仓位博弈超跌反弹（严格止损）",
       "ratio": "0.9300",
       "risk_level": "极高",
       "status_name": "极端下跌阶段",
       "status_type": "extreme_bear",
-      "total_amount": 742711876608,
-      "total_predicted_amount": 1226523927727,
+      "total_amount": 776531639296,
+      "total_predicted_amount": 1225268490663,
       "trade_time": "2026-12-25 11:30:00",
-      "up_ratio": "19.01"
+      "up_ratio": "16.25"
     },
     {
       "average_rise": "-0.5420",
@@ -36,24 +54,6 @@
       "total_predicted_amount": 1250599496098,
       "trade_time": "2026-12-25 10:30:00",
       "up_ratio": "16.56"
-    },
-    {
-      "average_rise": "0.7040",
-      "characteristics": "[\"全周期极度弱势，市场恐慌\", \"技术指标全面超卖\", \"可能出现技术性反弹\", \"振幅收敛至0.51%（1天）\", \"最近支撑位3578（0.2%，cycle_low）\", \"最近阻力位3653（+1.9%，jump_down）\"]",
-      "composite_score": "1.24",
-      "daily_score": "1.70",
-      "min120_score": "0.90",
-      "min30_score": "2.10",
-      "min60_score": "0.40",
-      "operation_suggestion": "空仓观望，可小仓位博弈超跌反弹（严格止损）；【振幅收敛1天（蓄势中），关注杀跌回升信号 | 接近支撑位3578（0.2%）】",
-      "ratio": "0.8800",
-      "risk_level": "极高",
-      "status_name": "极端下跌阶段",
-      "status_type": "extreme_bear",
-      "total_amount": 1198270349312,
-      "total_predicted_amount": 1203654178997,
-      "trade_time": "2026-12-24 15:00:00",
-      "up_ratio": "54.38"
     }
   ],
   "query": {
