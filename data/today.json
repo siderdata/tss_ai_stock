@@ -2,22 +2,22 @@
   "count": 3,
   "data": [
     {
-      "average_rise": "-0.9880",
+      "average_rise": "-1.0400",
       "characteristics": "[\"全周期极度弱势，市场恐慌\", \"技术指标全面超卖\", \"可能出现技术性反弹\", \"最近阻力位3653（+2.1%，jump_down）\"]",
-      "composite_score": "0.63",
+      "composite_score": "0.60",
       "daily_score": "0.90",
       "min120_score": "0.40",
-      "min30_score": "0.90",
+      "min30_score": "0.60",
       "min60_score": "0.30",
       "operation_suggestion": "空仓观望，可小仓位博弈超跌反弹（严格止损）",
-      "ratio": "0.9350",
+      "ratio": "0.9300",
       "risk_level": "极高",
       "status_name": "极端下跌阶段",
       "status_type": "extreme_bear",
-      "total_amount": 649334812160,
-      "total_predicted_amount": 1260683727715,
+      "total_amount": 742711876608,
+      "total_predicted_amount": 1226523927727,
       "trade_time": "2026-12-25 11:30:00",
-      "up_ratio": "15.68"
+      "up_ratio": "19.01"
     },
     {
       "average_rise": "-0.5420",
