@@ -2,7 +2,7 @@
   "protocol": "strategy_action_v1",
   "strategy": "smart_rotation_s2r1c1",
   "trade_date": "2026-12-29",
-  "timestamp": "2026-12-29T13:03:25",
+  "timestamp": "2026-12-29T14:03:26",
   "phase": {
     "main_phase": "逐浪 (S2-R1-C1)",
     "sub_phase": "日内战术"
@@ -11,14 +11,14 @@
     {
       "target": "159531.SZ",
       "action": "HOLD",
-      "target_pct": 1.5313080073268377,
+      "target_pct": 1.5224156519345813,
       "action_pct": 0.0,
       "reason": "战术持有: 1.5% (无 LLM, 维持)"
     },
     {
       "target": "588230.SH",
       "action": "HOLD",
-      "target_pct": 0.002727567518165507,
+      "target_pct": 0.0026868567868417684,
       "action_pct": 0.0,
       "reason": "战术持有: 0.0% (无 LLM, 维持)"
     }
@@ -43,7 +43,7 @@
   "llm_decision_loaded": false,
   "phase_mode": "tactical",
   "current_position": {
-    "159531.SZ": 1.5313080073268377,
-    "588230.SH": 0.002727567518165507
+    "159531.SZ": 1.5224156519345813,
+    "588230.SH": 0.0026868567868417684
   }
 }
