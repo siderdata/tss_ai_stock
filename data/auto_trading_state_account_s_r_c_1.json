@@ -1,9 +1,11 @@
 {
-  "today_buys": {},
+  "today_buys": {
+    "510050.SH": {
+      "date": "2027-01-01",
+      "qty": 28100
+    }
+  },
   "circuit_breaker": {
-    "active": true,
-    "reason": "单批次 4 笔失败,失败金额 ¥163608",
-    "activated_at": "2026-12-31T10:02:07.517040",
-    "until": "2026-12-31T23:59:59"
+    "active": false
   }
 }
